@@ -25,3 +25,14 @@ Nous pouvons décomposer ces miniatures en quatre éléments :
 ![](https://media.discordapp.net/attachments/502398241506328577/616899996440068097/unknown.png?width=500&height=244)
 
 Le bouton "RETOUR" redirige l'utilisateur sur la page d'accueil.
+Le bouton "CREER UN DOCUMENT" dirige l'utilisateur vers la page de création de document.
+
+![](https://media.discordapp.net/attachments/502398241506328577/616906017283899392/unknown.png?width=500&height=242)
+
+Cette page est composée : 
+- d'un bouton "CREER UN DOCUMENT" qui renvoit l'utilisateur à la page vu précédemment qui permet de choisir le type de création.
+- d'un magnifique logo licorne qui nous rappelle la grace et la magnificience des créateurs de cette application
+-  De plusieurs champs à remplir (obligatoire) avec les informations demandée : type de contract, adresse, nom, salaire...
+- D'un bouton "VALIDER" qui permet de valider l'envoit du formulaire.
+- d'un bouton "RETOUR" qui redirige l'utilisateur vers la page d'accueil.
+
