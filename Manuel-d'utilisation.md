@@ -1,2 +1,21 @@
 # Quel bouton fait quoi ? pourquoi cette page ? C'est quoi ce truc ?
 
+## Vous avez lancer votre application, parfait ! 
+## Vous arrivez à présent sur la magnifique page d'accueil 
+_admirez la magnifique licorne qui se profile tel un logo flat design des années 2018_
+
+![](https://media.discordapp.net/attachments/502398241506328577/616897781776252936/unknown.png?width=500&height=251)
+
+## Nous allons à présent détailler les éléments de cette page ainsi que leur utilisation.
+
+Les différents éléments (fichiers) déjà présents sont affichés plus bas sous forme de miniature.
+
+![](https://media.discordapp.net/attachments/502398241506328577/616898386767118337/unknown.png?width=500&height=272)
+
+Nous pouvons décomposer ces miniatures en quatre éléments : 
+1- 
+2-
+3-
+4- 
+![](https://media.discordapp.net/attachments/502398241506328577/616899179087790080/unknown.png?width=233&height=375)
+- Le bouton "Ajouter un document" sert à .... Ajouter un document. En cliquant dessus, l'utilisateur est redirigé vers 
