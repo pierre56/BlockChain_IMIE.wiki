@@ -14,13 +14,21 @@ Les différents éléments (fichiers) déjà présents sont affichés plus bas s
 
 Nous pouvons décomposer ces miniatures en quatre éléments : 
 
-1- Le titre du fichier (avec son extension) 
-2- L'icone du fichier (qui correspond à l'extension du fichier)
-3- La date d'ajout du fichier à la blockchain (ok pour "en format TZ" , mais on a pas masse de temps nan plus)
-4- Le bouton voir qui permet à l'utilisateur de visualiser son fichier.
+1.  Le titre du fichier (avec son extension) 
+2. L'icone du fichier (qui correspond à l'extension du fichier)
+3. La date d'ajout du fichier à la blockchain (ok pour "en format TZ" , mais on a pas masse de temps nan plus)
+4. Le bouton voir qui permet à l'utilisateur de visualiser son fichier.
 
 ![](https://media.discordapp.net/attachments/502398241506328577/616899179087790080/unknown.png?width=233&height=375)
 - Le bouton "Ajouter un document" sert à .... Ajouter un document. En cliquant dessus, l'utilisateur est redirigé vers une page où il peut choisir de créer un smart contracts ou d'ajouter le lien du fichier qu'il souhaite ajouter à la blockchain.
+
+La mise en ligne du document sur l'IPFS est faite par le manager à l'aide du service globalupload.
+https://globalupload.io/
+
+Le manager doit porter le fichier puis ajouter le lien du hash IPFS afin de le rentrer dans l'application.
+
+Dans cette page l'utilisateur doit renseigner deux champs obligatoires : le lien du document à sauvegarder ainsi que le nom du document (avec l'extension)
+____________
 
 ![](https://media.discordapp.net/attachments/502398241506328577/616899996440068097/unknown.png?width=500&height=244)
 
@@ -40,4 +48,4 @@ Le bouton "AJOUTER UN DOCUMENT" renvoit sur la page d'enregistrement de document
 
 ![](https://media.discordapp.net/attachments/502398241506328577/616922533433835532/unknown.png?width=501&height=285)
 
-Dans cette page l'utilisateur doit renseigner deux champs obligatoires : le lien du document à sauvegarder ainsi que le nom du document (avec l'extension)
+Dans cette page l'ajout de document permet la création d'un smart contrat incluant les informations du contrat de travail.
