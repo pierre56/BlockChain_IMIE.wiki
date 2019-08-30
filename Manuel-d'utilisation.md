@@ -36,3 +36,8 @@ Cette page est composée :
 - D'un bouton "VALIDER" qui permet de valider l'envoit du formulaire.
 - d'un bouton "RETOUR" qui redirige l'utilisateur vers la page d'accueil.
 
+Le bouton "AJOUTER UN DOCUMENT" renvoit sur la page d'enregistrement de document.
+
+![](https://media.discordapp.net/attachments/502398241506328577/616922533433835532/unknown.png?width=501&height=285)
+
+Dans cette page l'utilisateur doit renseigner deux champs obligatoires : le lien du document à sauvegarder ainsi que le nom du document (avec l'extension)
