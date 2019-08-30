@@ -13,9 +13,15 @@ Les différents éléments (fichiers) déjà présents sont affichés plus bas s
 ![](https://media.discordapp.net/attachments/502398241506328577/616898386767118337/unknown.png?width=500&height=272)
 
 Nous pouvons décomposer ces miniatures en quatre éléments : 
-1- 
-2-
-3-
-4- 
+
+1- Le titre du fichier (avec son extension) 
+2- L'icone du fichier (qui correspond à l'extension du fichier)
+3- La date d'ajout du fichier à la blockchain (ok pour "en format TZ" , mais on a pas masse de temps nan plus)
+4- Le bouton voir qui permet à l'utilisateur de visualiser son fichier.
+
 ![](https://media.discordapp.net/attachments/502398241506328577/616899179087790080/unknown.png?width=233&height=375)
-- Le bouton "Ajouter un document" sert à .... Ajouter un document. En cliquant dessus, l'utilisateur est redirigé vers 
+- Le bouton "Ajouter un document" sert à .... Ajouter un document. En cliquant dessus, l'utilisateur est redirigé vers une page où il peut choisir de créer un smart contracts ou d'ajouter le lien du fichier qu'il souhaite ajouter à la blockchain.
+
+![](https://media.discordapp.net/attachments/502398241506328577/616899996440068097/unknown.png?width=500&height=244)
+
+Le bouton "RETOUR" redirige l'utilisateur sur la page d'accueil.
