@@ -44,6 +44,7 @@ ToDo :
 MSBUILD : error MSB3428: Impossible de charger le composant Visual C++ "VCBuild.exe". Pour corriger le problème, vous devez 1) installer le Kit de développement .NET Framew ork 2.0 SDK, 2) installer Microsoft Visual Studio 2005 ou 3) ajouter l'emplacement du composant au chemin d'accès système, s'il est installé ailleurs.  [C:\Users\pierre le
 dorze\AppData\Roaming\npm\node_modules\ipfs\node_modules\tiny-secp256k1\build\binding.sln]
 `
+![bug_install_ipfs](https://github.com/pierre56/BlockChain_IMIE/blob/master/Documentation/IPFS/bug_install_ipfs.PNG)
 ### a faire
 > Open CMD as admin
 > très con il installe python 2.7 en mm temps -__-
@@ -54,7 +55,7 @@ npm install node-gyp
 
 ## Install de IPFS Desktop
 > Finalement très chiant avec npm
-
+![IPFS_Desktop](https://github.com/pierre56/BlockChain_IMIE/blob/master/Documentation/IPFS/IPFS_Desktop.PNG)
 https://github.com/ipfs-shipyard/ipfs-desktop#ipfs-desktop
 
 
@@ -65,9 +66,13 @@ Localhost :
 ***
 ## Installation de l'extension IPFS Compagnon sur Brave
 https://chrome.google.com/webstore/detail/ipfs-companion/nibjojkomfdiaoajekhjakgkdhaomnch
-
+![Brave_Localhost](https://github.com/pierre56/BlockChain_IMIE/blob/master/Documentation/IPFS/Brave_Localhost.PNG)
 
 ***
 ## Voir si possible de Pin un Noeud IPFS avec le compte MetaMask
 
 https://docs.ipfs.io/guides/concepts/pinning/
+
+***
+## Ajout d'un fichier sur Noeud IPFS
+![Push_file_notario](https://github.com/pierre56/BlockChain_IMIE/blob/master/Documentation/IPFS/Push_file_notario.PNG)
