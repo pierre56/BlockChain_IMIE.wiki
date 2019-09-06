@@ -1,18 +1,18 @@
 # IPFS
 ## Qu'est-ce que IPFS ?
-IPFS est un protocole qui définit un système de fichiers adressable par le contenu, coordonne la réception du contenu en combinant plusieurs idées comme Kadamélia, BitTorrent, Git et bien plus.
+IPFS est un protocole qui définit un système de fichiers adressable par le contenu.
 
 ## IPFS est un système de fichiers.
-Il y a des répertoires et des fichiers montables sur votre système de fichiers via à FUSE.
+Il y a des répertoires et des fichiers montables sur votre système de fichiers.
 
 ## IPFS est un réseaux. 
 Les fichiers sont accessibles via des passerelles comme https://ipfs.io. Les navigateurs peuvent être équipés d'extension pour utiliser le format ipfs:// directement, et adresser des signatures pour garantir l'authenticité du contenu.
 
 ## IPFS est réseaux p2p. 
-Il prend en charge les transferts de fichiers peer-to-peer dans le monde entier avec une architecture complètement décentralisée et sans point de défaillance central.
+Il prend en charge les transferts de fichiers peer-to-peer avec une architecture décentralisée et sans point de défaillance central.
 
 ## IPFS est CDN. 
-Ajoutez un fichier à votre référentiel local. Il est désormais disponible dans le monde entier avec un adressage par hachage de contenu convivial pour le cache et une distribution de bande passante de type BitTorrent.
+Ajoutez un fichier à votre référentiel local. Il est désormais disponible dans le monde entier avec un adressage par hachage de contenu pour le cache et une distribution de bande passante de type BitTorrent.
 
 ## DOC
 https://ipfs.io/#implementations
@@ -24,8 +24,8 @@ https://github.com/ipfs/js-ipfs/tree/master/examples
 
 ***
 ToDo :
-- [ ] Installation de IPFS en local sur le poste (Via IPFS Desktop)
-- [ ] Installation de l'extension IPFS Compagnon sur Brave
+- [x] Installation de IPFS en local sur le poste (Via IPFS Desktop)
+- [x] Installation de l'extension IPFS Compagnon sur Brave
 - [ ] Utilisation de l'extension MetaMask afin d'intéragir avec la blockchain en local
    - Voir si possible de Pin un Noeud IPFS avec le compte MetaMask
 
