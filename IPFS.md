@@ -32,6 +32,14 @@ ToDo :
 
 
 ***
+# Choix IPFS ou en local
+## utilisation d'un service en ligne
+  https://globalupload.io/
+  Min
+  https://file.globalupload.io/zDRTqBgoJs.docx
+  Hash
+  https://ipfs.globalupload.io/QmXBr1pvNrSeFWX8UqhnpQn3BHt9yPncq3FXFd7q5uVZZc
+
 
 ## Installation de IPFS en local sur le poste
 ### [Doc](https://www.npmjs.com/package/ipfs)
@@ -76,3 +84,12 @@ https://docs.ipfs.io/guides/concepts/pinning/
 ***
 ## Ajout d'un fichier sur Noeud IPFS
 ![Push_file_notario](https://github.com/pierre56/BlockChain_IMIE/blob/master/Documentation/IPFS/Push_file_notario.PNG)
+
+***
+## Signature des documents avant dépose sur IPFS
+### Signature des documents (Clef publique / clef privée)
+https://solidity.readthedocs.io/en/v0.5.10/solidity-by-example.html
+
+_________
+
+
